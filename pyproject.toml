@@ -24,18 +24,18 @@ classifiers = [
     "Intended Audience :: Science/Research",
     "Topic :: Scientific/Engineering :: GIS",
 ]
-requires-python = ">=3.11"
+requires-python = ">=3.13"
 dependencies = [
-    "esda>=2.6.0",
-    "geopandas>=1.0.1",
-    "libpysal>=4.12.1",
-    "momepy>=0.9.0",
-    "networkx>=3.3",
-    "numpy>=1.26",
-    "pandas>=2.2.3",
-    "scipy>=1.14.1",
-    "shapely>=2.0.6",
-    "scikit-learn>=1.2.0",
+    "esda>=2.7.0",
+    "geopandas>=1.1.0",
+    "libpysal>=4.13.0",
+    "momepy>=0.10.0",
+    "networkx>=3.5",
+    "numpy>=2.3",
+    "pandas>=2.3.0",
+    "scipy>=1.15.0",
+    "scikit-learn>=1.7.0",
+    "shapely>=2.1.0",
 ]
 
 [project.urls]
@@ -47,9 +47,9 @@ tests = [
     "codecov",
     "coverage",
     "matplotlib",
-    "mypy>=1.15.0,<2",
+    "mypy>=1.17.0,<2",
     "pre-commit",
-    "pyarrow>=17.0",
+    "pyarrow>=19.0",
     "pytest",
     "pytest-cov",
     "pytest-xdist",

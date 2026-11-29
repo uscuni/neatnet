@@ -1,0 +1,23 @@
+---
+name: py313_neatnet-oldest
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - esda=2.7.0
+  - geopandas=1.1.0
+  - libpysal=4.13.0
+  - momepy=0.10.0
+  - networkx=3.5
+  - numpy=2.3
+  - pandas=2.3.0
+  - scipy=1.15.0
+  - scikit-learn=1.7.0
+  - shapely=2.1
+  # testing
+  - matplotlib
+  - pre-commit
+  - pyarrow=19.0
+  - pytest
+  - pytest-cov
+  - pytest-xdist
