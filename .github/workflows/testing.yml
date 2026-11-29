@@ -26,7 +26,7 @@ jobs:
         os: [ubuntu-latest]
         environment-file:
           [
-            py313_oldest.
+            py313_oldest,
             py313_latest,
             py314_latest,
             py315_latest,
